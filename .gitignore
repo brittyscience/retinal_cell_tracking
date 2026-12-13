@@ -1,0 +1,28 @@
+# Below are the files git need to ignore 
+
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Research data
+data/
+
+# Generated results
+outputs/
+results/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Secrets
+.env
+
+#notes
+notes/
+notes/concept_notes.md
